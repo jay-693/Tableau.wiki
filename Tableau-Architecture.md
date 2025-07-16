@@ -6,11 +6,14 @@
 
 3. Tableau Server is an enterprise-class business analytics platform to level up thousands of clients. Tableau Server presents powerful mobile- and browser-based analytics and workings among a company’s presented data strategy and security protocols.
 
-**Tableau Architecture Overview:**
+**Tableau Architecture [Overview](https://data-flair.training/blogs/tableau-architecture/):**
 +-------------------------------------------------------------+
 |                   Client Layer (Frontend)                   |
 |-------------------------------------------------------------|
-| Tableau Desktop | Tableau Web | Tableau Mobile | Tableau Prep |
+|                      Tableau Desktop
+|                        Tableau Web  
+|                      Tableau Mobile  
+|                       Tableau Prep 
 +-------------------------------------------------------------+
 
                     ⇅
@@ -40,9 +43,9 @@
 |   - Tableau Extracts (.hyper files)                         |
 +-------------------------------------------------------------+
 
-Components of Tableau Architecture:-
+Components of Tableau Architecture:-[Source site](https://www.guru99.com/tableau-architecture.html)
 
-**1. Client Layer (Front-End)**[Source site](https://www.guru99.com/tableau-architecture.html)
+**1. Client Layer (Front-End)**
 This is where users interact with Tableau:
 
 * Tableau Desktop: Authoring tool for dashboards, reports, and data connections.
